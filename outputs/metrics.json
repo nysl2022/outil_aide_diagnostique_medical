@@ -1,0 +1,28 @@
+{
+    "logistic_regression": {
+        "test_accuracy": 0.9824561403508771,
+        "test_recall_malignant": 0.9761904761904762,
+        "test_precision_malignant": 0.9761904761904762,
+        "test_f1_malignant": 0.9761904761904762,
+        "test_recall_benign": 0.9861111111111112,
+        "test_precision_benign": 0.9861111111111112,
+        "test_f1_benign": 0.9861111111111112,
+        "cv_accuracy_mean": 0.9802197802197803,
+        "cv_accuracy_std": 0.012815278889769896,
+        "cv_f1_malignant_mean": 0.9731146465474824,
+        "cv_f1_malignant_std": 0.017663864390673068
+    },
+    "random_forest": {
+        "test_accuracy": 0.956140350877193,
+        "test_recall_malignant": 0.9285714285714286,
+        "test_precision_malignant": 0.9512195121951219,
+        "test_f1_malignant": 0.9397590361445783,
+        "test_recall_benign": 0.9722222222222222,
+        "test_precision_benign": 0.958904109589041,
+        "test_f1_benign": 0.9655172413793104,
+        "cv_accuracy_mean": 0.9494505494505496,
+        "cv_accuracy_std": 0.025630557779539775,
+        "cv_f1_malignant_mean": 0.9311329639428276,
+        "cv_f1_malignant_std": 0.03543593254845488
+    }
+}
